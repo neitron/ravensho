@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticker Pack Odds – Potion Merge: Tower Mystery – Ravensho</title>
+    <meta name="description" content="Sticker pack contents and drop probabilities in Potion Merge: Tower Mystery.">
+    <link rel="icon" href="/assets/ravensho-logo-mini-square.png" type="image/png">
+    <style>
+        :root {
+            --bg: #0b0b0b;
+            --text: #e8e6ef;
+            --muted: #aca3c6;
+            --accent: #8a7bd9;
+            --card: #141217;
+            --border: #2a2435;
+            --gold: #f2c14e;
+            --gold-bg: rgba(242, 193, 78, 0.08);
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+                Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        header {
+            position: sticky; top: 0; z-index: 10;
+            background: rgba(11, 11, 11, 0.8);
+            backdrop-filter: saturate(120%) blur(8px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav {
+            max-width: 860px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 12px 20px;
+        }
+        .brand img { height: 36px; width: auto; display: block; }
+        .nav a.home { color: var(--text); opacity: 0.9; }
+        main { max-width: 860px; margin: 0 auto; padding: 24px 20px 48px; }
+        h1 { font-size: 32px; margin: 0 0 4px; }
+        h2 { font-size: 22px; margin: 0; }
+        p.meta { color: var(--muted); margin: 0 0 20px; }
+        .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; padding: 0; list-style: none; }
+        .jump a {
+            display: flex; align-items: center; gap: 6px; padding: 3px 12px 3px 6px; border: 1px solid var(--border);
+            border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px;
+        }
+        .jump img { width: 24px; height: 24px; object-fit: contain; }
+        .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0 0; }
+        .rule { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+        .rule img { width: 56px; height: 56px; object-fit: contain; float: right; margin: 0 0 4px 8px; }
+        .rule h3 { margin: 0 0 4px; font-size: 16px; }
+        .rule p { margin: 0; color: var(--muted); font-size: 15px; }
+        h2.part { font-size: 24px; margin: 40px 0 4px; }
+        .pack {
+            background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+            padding: 16px 20px; margin: 16px 0; scroll-margin-top: 76px;
+        }
+        .pack:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+        .pack-head { display: flex; align-items: center; gap: 16px; }
+        .pack-head img { width: 96px; height: 96px; object-fit: contain; flex: none; }
+        .count { margin: 0; color: var(--muted); }
+        .label { margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+        ul.sure { margin: 2px 0 0; padding-left: 20px; }
+        table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 12px 0 0; font-size: 15px; }
+        th:first-child { width: 34%; }
+        th, td { text-align: center; padding: 8px 4px; border: 1px solid var(--border); }
+        thead th { color: var(--muted); font-weight: 600; }
+        tbody th { font-weight: 600; line-height: 1.1; }
+        td { color: var(--text); }
+        tr.gold th, tr.gold td { background: var(--gold-bg); }
+        tr.gold td { color: var(--gold); }
+        .stars { display: inline-flex; gap: 1px; vertical-align: middle; }
+        .star { width: 18px; height: 18px; }
+        .kind { display: block; font-size: 12px; color: var(--gold); margin-top: 2px; }
+        .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+        .scroll { overflow-x: auto; }
+        .note { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+        .note b { color: var(--gold); }
+        footer { border-top: 1px solid var(--border); margin-top: 24px; padding: 16px 20px; color: var(--muted); }
+        .footer-inner { max-width: 860px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+        @media (max-width: 600px) {
+            h1 { font-size: 26px; }
+            main { padding: 20px 12px 40px; }
+            .pack { padding: 14px 12px; }
+            .pack-head img { width: 72px; height: 72px; }
+            table { font-size: 13px; }
+            th, td { padding: 6px 2px; }
+            .star { width: 14px; height: 14px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav">
+        <a class="brand" href="/" aria-label="Ravensho home"><img src="/assets/ravensho-logo-horizontal.png" alt="Ravensho"></a>
+        <a class="home" href="/">Home</a>
+    </div>
+</header>
+
+<main>
+    <h1>Sticker Pack Odds</h1>
+    <p class="meta">Potion Merge: Tower Mystery · Last updated 26 November 2026</p>
+    <p>Every sticker pack gives a fixed number of stickers. Each sticker in a pack has its own odds, shown in its own column: column 1 is the first sticker of the pack, column 2 the second, and so on. Each column adds up to 100%.</p>
+    <ul class="jump"><li><a href="#starter_pack"><img src="img/starter_pack.png" alt="">Starter Pack</a></li><li><a href="#common_pack"><img src="img/common_pack.png" alt="">Common Pack</a></li><li><a href="#uncommon_pack"><img src="img/uncommon_pack.png" alt="">Uncommon Pack</a></li><li><a href="#rare_pack"><img src="img/rare_pack.png" alt="">Rare Pack</a></li><li><a href="#epic_pack"><img src="img/epic_pack.png" alt="">Epic Pack</a></li><li><a href="#large_starter_pack"><img src="img/large_starter_pack.png" alt="">Large Starter Pack</a></li><li><a href="#large_common_pack"><img src="img/large_common_pack.png" alt="">Large Common Pack</a></li><li><a href="#large_uncommon_pack"><img src="img/large_uncommon_pack.png" alt="">Large Uncommon Pack</a></li><li><a href="#large_rare_pack"><img src="img/large_rare_pack.png" alt="">Large Rare Pack</a></li><li><a href="#large_epic_pack"><img src="img/large_epic_pack.png" alt="">Large Epic Pack</a></li><li><a href="#diamond_pack"><img src="img/diamond_pack.png" alt="">Diamond Pack</a></li></ul>
+
+    <h2 class="part" id="rules">How stickers work</h2>
+    <div class="rules">
+        <div class="rule"><img src="img/sticker_regular.png" alt=""><h3>Sets</h3><p>Stickers are collected into sets of 9. New sets unlock as you level up. Complete a set to get its reward.</p></div>
+        <div class="rule"><img src="img/stars.png" alt=""><h3>Ratings</h3><p>Every sticker has a rating from 1★ to 5★. The higher the rating, the rarer the sticker.</p></div>
+        <div class="rule"><img src="img/sticker_golden.png" alt=""><h3>Golden stickers</h3><p>Golden stickers have a gold frame and come in 3★, 4★ and 5★. They are counted apart from regular stickers of the same rating.</p></div>
+        <div class="rule"><h3>Opening a pack</h3><p>Each sticker first gets its rating from the odds of its column. Then one sticker of that rating is picked at random from your unlocked sets, every one with the same chance. One pack never holds the same sticker twice.</p></div>
+        <div class="rule"><h3>Duplicates</h3><p>A sticker you already have becomes stars: one star for each ★ of its rating. A duplicate 3★ sticker gives 3 stars. Spend stars on chests in the Stars Shop.</p></div>
+        <div class="rule"><h3>New sticker protection</h3><p>After 10 duplicates in a row of the same rating, the next sticker of that rating is one you do not have yet, as long as one is left in your unlocked sets.</p></div>
+        <div class="rule"><h3>Missing ratings</h3><p>If your unlocked sets have no sticker of the rating a sticker rolled, that sticker takes another rating that is available, picked at random.</p></div>
+    </div>
+
+    <h2 class="part">Packs</h2>
+    
+<section class="pack" id="starter_pack">
+  <div class="pack-head">
+    <img src="img/starter_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Starter Pack</h2>
+      <p class="count">2 stickers</p>
+    </div>
+  </div>
+  
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>100%</td><td>100%</td></tr></tbody>
+  </table></div>
+  
+</section>
+<section class="pack" id="common_pack">
+  <div class="pack-head">
+    <img src="img/common_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Common Pack</h2>
+      <p class="count">3 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 2★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>100%</td><td>75%</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>25%</td><td>100%</td></tr></tbody>
+  </table></div>
+  
+</section>
+<section class="pack" id="uncommon_pack">
+  <div class="pack-head">
+    <img src="img/uncommon_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Uncommon Pack</h2>
+      <p class="count">3 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 3★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>100%</td><td>75%</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>25%</td><td>–</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>90%</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>10%</td></tr></tbody>
+  </table></div>
+  <p class="note">Chance of at least one Golden sticker: <b>10%</b></p>
+</section>
+<section class="pack" id="rare_pack">
+  <div class="pack-head">
+    <img src="img/rare_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Rare Pack</h2>
+      <p class="count">4 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 4★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>75%</td><td>68%</td><td>–</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>25%</td><td>23%</td><td>71%</td><td>–</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>9%</td><td>24%</td><td>–</td></tr><tr><th><span class="sr">4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>–</td><td>90%</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>5%</td><td>–</td></tr><tr class="gold"><th><span class="sr">Golden 4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>–</td><td>10%</td></tr></tbody>
+  </table></div>
+  <p class="note">Chance of at least one Golden sticker: <b>14.5%</b></p>
+</section>
+<section class="pack" id="epic_pack">
+  <div class="pack-head">
+    <img src="img/epic_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Epic Pack</h2>
+      <p class="count">4 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 5★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>68%</td><td>–</td><td>–</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>23%</td><td>71%</td><td>–</td><td>–</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>9%</td><td>24%</td><td>–</td><td>–</td></tr><tr><th><span class="sr">4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>95%</td><td>–</td></tr><tr><th><span class="sr">5★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>–</td><td>90%</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>5%</td><td>–</td><td>–</td></tr><tr class="gold"><th><span class="sr">Golden 4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>5%</td><td>–</td></tr><tr class="gold"><th><span class="sr">Golden 5★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>–</td><td>10%</td></tr></tbody>
+  </table></div>
+  <p class="note">Chance of at least one Golden sticker: <b>18.8%</b></p>
+</section>
+<section class="pack" id="large_starter_pack">
+  <div class="pack-head">
+    <img src="img/large_starter_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Large Starter Pack</h2>
+      <p class="count">4 stickers</p>
+    </div>
+  </div>
+  
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>100%</td><td>100%</td><td>100%</td><td>75%</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>–</td><td>25%</td></tr></tbody>
+  </table></div>
+  
+</section>
+<section class="pack" id="large_common_pack">
+  <div class="pack-head">
+    <img src="img/large_common_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Large Common Pack</h2>
+      <p class="count">5 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 2★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>100%</td><td>75%</td><td>–</td><td>75%</td><td>75%</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>25%</td><td>100%</td><td>25%</td><td>25%</td></tr></tbody>
+  </table></div>
+  
+</section>
+<section class="pack" id="large_uncommon_pack">
+  <div class="pack-head">
+    <img src="img/large_uncommon_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Large Uncommon Pack</h2>
+      <p class="count">5 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 3★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>100%</td><td>68%</td><td>–</td><td>100%</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>23%</td><td>–</td><td>–</td><td>71%</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>9%</td><td>90%</td><td>–</td><td>24%</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>10%</td><td>–</td><td>5%</td></tr></tbody>
+  </table></div>
+  <p class="note">Chance of at least one Golden sticker: <b>14.5%</b></p>
+</section>
+<section class="pack" id="large_rare_pack">
+  <div class="pack-head">
+    <img src="img/large_rare_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Large Rare Pack</h2>
+      <p class="count">6 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 4★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>75%</td><td>68%</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>25%</td><td>23%</td><td>71%</td><td>–</td><td>100%</td><td>67%</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>9%</td><td>24%</td><td>–</td><td>–</td><td>26%</td></tr><tr><th><span class="sr">4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>–</td><td>90%</td><td>–</td><td>7%</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>5%</td><td>–</td><td>–</td><td>–</td></tr><tr class="gold"><th><span class="sr">Golden 4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>–</td><td>10%</td><td>–</td><td>–</td></tr></tbody>
+  </table></div>
+  <p class="note">Chance of at least one Golden sticker: <b>14.5%</b></p>
+</section>
+<section class="pack" id="large_epic_pack">
+  <div class="pack-head">
+    <img src="img/large_epic_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Large Epic Pack</h2>
+      <p class="count">6 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 5★ or higher</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead>
+    <tbody><tr><th><span class="sr">1★</span><span class="stars"><img src="img/star.png" alt="" class="star"></span></th><td>68%</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>23%</td><td>71%</td><td>–</td><td>–</td><td>100%</td><td>–</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>9%</td><td>24%</td><td>–</td><td>–</td><td>–</td><td>75%</td></tr><tr><th><span class="sr">4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>95%</td><td>–</td><td>–</td><td>15%</td></tr><tr><th><span class="sr">5★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>–</td><td>90%</td><td>–</td><td>–</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>5%</td><td>–</td><td>–</td><td>–</td><td>5%</td></tr><tr class="gold"><th><span class="sr">Golden 4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>5%</td><td>–</td><td>–</td><td>5%</td></tr><tr class="gold"><th><span class="sr">Golden 5★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>–</td><td>10%</td><td>–</td><td>–</td></tr></tbody>
+  </table></div>
+  <p class="note">Chance of at least one Golden sticker: <b>26.9%</b></p>
+</section>
+<section class="pack" id="diamond_pack">
+  <div class="pack-head">
+    <img src="img/diamond_pack.png" alt="" width="96" height="96" loading="lazy">
+    <div>
+      <h2>Diamond Pack</h2>
+      <p class="count">4 stickers</p>
+    </div>
+  </div>
+  <p class="label">Guaranteed in every pack</p><ul class="sure"><li>At least one sticker rated 4★ or higher</li><li>1 Golden sticker (3★ to 5★)</li></ul>
+  <div class="scroll"><table>
+    <thead><tr><th>Sticker</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead>
+    <tbody><tr><th><span class="sr">2★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>70%</td><td>–</td><td>–</td><td>–</td></tr><tr><th><span class="sr">3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>25%</td><td>70%</td><td>–</td><td>–</td></tr><tr><th><span class="sr">4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>25%</td><td>70%</td><td>–</td></tr><tr><th><span class="sr">5★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span></th><td>–</td><td>–</td><td>30%</td><td>–</td></tr><tr class="gold"><th><span class="sr">Golden 3★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>5%</td><td>–</td><td>–</td><td>50%</td></tr><tr class="gold"><th><span class="sr">Golden 4★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>5%</td><td>–</td><td>30%</td></tr><tr class="gold"><th><span class="sr">Golden 5★</span><span class="stars"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"><img src="img/star.png" alt="" class="star"></span><span class="kind">Golden</span></th><td>–</td><td>–</td><td>–</td><td>20%</td></tr></tbody>
+  </table></div>
+  
+</section>
+
+    <p class="note">Odds are for the current version of the game and may change with updates; this page is updated with them. Questions: <a href="mailto:ravenshogames@gmail.com">ravenshogames@gmail.com</a></p>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div>© <span id="year"></span> Ravensho</div>
+        <div><a href="/">ravensho.com</a></div>
+    </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
